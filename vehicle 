@@ -1,0 +1,15 @@
+Include <stdio.h>
+
+ int main(){
+
+int v,w;
+
+scanf("%d%d",&v,&w);
+
+int tw ((4v)-w)/2;
+
+int fw-v-tw;
+
+printf("tw:Sainfw:%d", tw, fw);
+
+return 0;
